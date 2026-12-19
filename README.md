@@ -8,6 +8,7 @@ OpenHarmony是由开放原子开源基金会（OpenAtom Foundation）孵化及�
   - [Community](#community)
   - [Conferences](#conferences)
   - [Examples](#examples)
+  - [Toolchain](#toolchain)
 - [Components & Libraries](#components--libraries)
   - [UI Components](#ui-components)
     - [JS Components](#js-components)
@@ -24,6 +25,9 @@ OpenHarmony是由开放原子开源基金会（OpenAtom Foundation）孵化及�
 
 - [鸿蒙HarmonyOS技术社区](https://harmonyos.51cto.com/)
 - [电子发烧友技术专区](https://bbs.elecfans.com/harmonyos)
+
+### Toolchain
+- [ohos-go](https://github.com/sysit/ohos-go) - 基于 go1.27.5 的 Go 工具链 fork，把 OpenHarmony / HarmonyOS 加成受支持的 GOOS=openharmony（arm64 / amd64），支持 cgo 与 c-shared。
 
 ### Community
 - [OpenHarmony社区](https://www.openharmony.cn/community/)
